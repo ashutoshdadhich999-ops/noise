@@ -1,0 +1,16 @@
+# data + experiment outputs (large / regenerated)
+data/
+outputs/
+cache/
+checkpoints/
+*.pt
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
